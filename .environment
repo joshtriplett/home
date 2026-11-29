@@ -3,7 +3,7 @@ if [ -z "$TERMUX_VERSION" ]; then
     PATH="/usr/lib/ccache:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games"
 fi
 PATH="$HOME/.local/bin:$PATH"
-EDITOR=vim
+EDITOR=nvim
 PAGER=less
 LESS='-iQR'
 BROWSER=firefox

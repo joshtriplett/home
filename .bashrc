@@ -57,6 +57,11 @@ alias fgrep='fgrep --color=auto'
 
 alias gdiff='git diff --no-index'
 
+alias vi=nvim
+alias vim=nvim
+alias view='nvim -R'
+alias vimdiff='nvim -d'
+
 # set variable identifying the chroot you work in (used in the prompt below)
 if [ -r /etc/debian_chroot ]; then
     debian_chroot=$(cat /etc/debian_chroot)

@@ -2,13 +2,11 @@ filetype plugin indent on
 set diffopt+=vertical
 set display+=uhex
 set formatoptions+=n
-set guicursor+=t:blinkon0
 set listchars=tab:>-
 set mouse=
 set nohidden
 set noincsearch
 set nomodeline
-set nrformats+=blank
 set scrolloff=6
 set shortmess+=I
 set termguicolors
@@ -17,6 +15,11 @@ set winheight=5
 set winminheight=0
 set winminwidth=0
 syntax on
+
+if has('nvim-0.11')
+    set guicursor+=t:blinkon0
+    set nrformats+=blank
+endif
 
 let &packpath=&runtimepath
 
